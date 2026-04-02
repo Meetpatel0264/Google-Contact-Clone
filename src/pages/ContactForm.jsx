@@ -50,7 +50,6 @@ const ContactForm = ({ contacts, setContacts, edit }) => {
                 <button className="btn-cancel" style={{ fontSize: 13 }}><i className="bi bi-camera me-1"></i>Add photo</button>
             </div>
 
-            {/* Name */}
             <div className="field-row">
                 <i className="bi bi-person" style={{ fontSize: 20, color: 'var(--on-surface-variant)', marginTop: 22 }}></i>
                 <div className="field-group">
@@ -68,7 +67,6 @@ const ContactForm = ({ contacts, setContacts, edit }) => {
 
             <hr className="form-divider" />
 
-            {/* Phone */}
             <div className="field-row">
                 <i className="bi bi-telephone" style={{ fontSize: 20, color: 'var(--on-surface-variant)', marginTop: 22 }}></i>
                 <div className="field-group">
@@ -85,7 +83,6 @@ const ContactForm = ({ contacts, setContacts, edit }) => {
                 </div>
             </div>
 
-            {/* Email */}
             <div className="field-row">
                 <i className="bi bi-envelope" style={{ fontSize: 20, color: 'var(--on-surface-variant)', marginTop: 22 }}></i>
                 <div className="field-group">
